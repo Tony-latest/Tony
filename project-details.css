@@ -1,0 +1,288 @@
+/* PROJECT DETAILS PAGE */
+
+.back-btn {
+    color: #D4AF37;
+    border: 1px solid #D4AF37;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #D4AF37;
+    color: #090909;
+}
+
+
+/* PROJECT HERO */
+
+.project-hero {
+    text-align: center;
+    padding: 100px 7%;
+    background: #0d0d0d;
+}
+
+.project-hero h1 {
+    font-size: clamp(35px, 5vw, 60px);
+    margin: 20px 0;
+}
+
+.project-hero h1 span {
+    color: #D4AF37;
+}
+
+.project-hero > p:not(.section-subtitle) {
+    max-width: 650px;
+    margin: auto;
+    color: #aaaaaa;
+}
+
+
+/* PROJECT TAGS */
+
+.project-tags {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.project-tags span {
+    color: #D4AF37;
+    background: #211d10;
+    border: 1px solid #66552D;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+
+/* PROJECT OVERVIEW */
+
+.project-overview {
+    max-width: 1200px;
+    margin: auto;
+    padding: 90px 6%;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.overview-image,
+.overview-content {
+    flex: 1;
+}
+
+.overview-image img {
+    width: 100%;
+    border-radius: 12px;
+    border: 2px solid #D4AF37;
+}
+
+.overview-content h2 {
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.overview-content p {
+    color: #aaaaaa;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+
+/* PROJECT INFORMATION */
+
+.project-information {
+    text-align: center;
+    padding: 80px 6%;
+    background: #101010;
+}
+
+.project-information h2 {
+    font-size: 32px;
+    color: #D4AF37;
+    margin-bottom: 35px;
+}
+
+.information-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.information-card {
+    background: #191919;
+    border: 1px solid #333333;
+    border-radius: 10px;
+    padding: 30px 20px;
+}
+
+.information-card h3 {
+    color: #D4AF37;
+    margin-bottom: 15px;
+}
+
+.information-card p {
+    color: #aaaaaa;
+    line-height: 1.8;
+}
+
+
+/* PROJECT NAVIGATION */
+
+.project-navigation {
+    text-align: center;
+    padding: 70px 5%;
+}
+
+
+/* RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .project-overview {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .information-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-hero {
+        padding: 70px 5%;
+    }
+
+    .back-btn {
+        font-size: 13px;
+        padding: 8px 12px;
+    }
+
+}
+
+/* FIX PROJECT HEADER */
+.project-header {
+    width: 100%;
+    min-height: 80px;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    background: #080808;
+    box-sizing: border-box;
+}
+
+.project-logo {
+    color: #D4AF37;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.back-btn {
+    display: inline-block;
+    color: #D4AF37;
+    border: 1px solid #D4AF37;
+    padding: 12px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #D4AF37;
+    color: #080808;
+}
+
+/* FIX JESKY BOUTIQUE TITLE */
+.project-hero {
+    width: 100%;
+    min-height: 450px;
+    padding: 80px 7%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.project-hero h1 {
+    width: 100%;
+    color: #D4AF37;
+    font-size: clamp(35px, 6vw, 65px);
+    text-align: center;
+    overflow-wrap: break-word;
+}
+
+.project-hero p {
+    max-width: 750px;
+    width: 100%;
+    margin: 20px auto;
+    text-align: center;
+    line-height: 1.7;
+}
+
+.project-tags {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+    .project-header {
+        padding: 15px 5%;
+        gap: 10px;
+    }
+
+    .project-logo {
+        font-size: 18px;
+        letter-spacing: 2px;
+    }
+
+    .back-btn {
+        font-size: 12px;
+        padding: 9px 12px;
+    }
+
+    .project-hero {
+        padding: 60px 5%;
+    }
+}
+
+/* STYLE BACK TO MY PROJECTS LINK */
+.project-footer a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    color: #D4AF37;
+    border: 1px solid #D4AF37;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.project-footer a:hover {
+    background: #D4AF37;
+    color: #080808;
+    transform: translateY(-3px);
+}
+
+/* FOOTER ALIGNMENT */
+.project-footer {
+    text-align: center;
+    padding: 35px 7%;
+}
